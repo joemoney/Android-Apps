@@ -1,0 +1,17 @@
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+local.properties
+.gradle/
+.idea/
+*.iml
+*.apk
+*.class
+*.aab
+*.aar
+*.ap_
+*.dex
+*.log
+**/build/
+**/.cxx/
+**/.externalNativeBuild/

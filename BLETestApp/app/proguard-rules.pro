@@ -1,0 +1,2 @@
+-keep class com.example.bletestapp.** { *; }
+-keep interface android.bluetooth.** { *; }
